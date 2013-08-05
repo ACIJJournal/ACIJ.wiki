@@ -25,7 +25,7 @@
     </tr>
     <tr>
       <td><p>The Verification of Virtual Community Member's Socio-Demographic Profile [<a href="http://airccse.org/journal/acij/papers/4313acij03.pdf">pdf</a> ]<br />
-        Fedushko Solomia<sup>1</sup>, Peleschyshyn Oksana<sup>2</sup>, Peleschyshyn Andriy<sup>1</sup> and Syerov Yuriy<sup>1</sup>, 1Lviv Polytechnic Nationa<sup>l</sup> University, Ukraine and <sup>2</sup>Ivan Franko National University of Lviv, Ukraine</p></td>
+        Fedushko Solomia<sup>1</sup>, Peleschyshyn Oksana<sup>2</sup>, Peleschyshyn Andriy<sup>1</sup> and Syerov Yuriy<sup>2</sup>, <sup>1</sup>Lviv Polytechnic National University, Ukraine and <sup>2</sup>Ivan Franko National University of Lviv, Ukraine</p></td>
     </tr>
     <tr>
       <td><p>Performance Evaluation of Ontology and Fuzzybase CBIR [<a href="http://airccse.org/journal/acij/papers/4313acij04.pdf">pdf</a> ]<br />
