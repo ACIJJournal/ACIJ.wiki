@@ -1,5 +1,5 @@
-<h3><strong><p align="center"><font color="#FF0000"><font size="+1">  Advanced Computing: An International Journal (ACIJ)
-</font></font></strong></h3></p>
+<h3><a href="http://airccse.org/journal/acij/acij.html"><strong><p align="center"><font color="#FF0000"><font size="+1">  Advanced Computing: An International Journal (ACIJ)
+</font></font></strong></h3></a></p>
 <h4><strong><font color="#FF0000">Scope & Topics :</font></strong></h4>
 <p style="font:normal 15px Trebuchet MS; line-height:23px;" align="justify">Advanced Computing: An International Journal (ACIJ) is a bi monthly open access peer-reviewed journal that publishes articles which contribute new results in all areas of the advanced computing. The journal focuses on all technical and practical aspects of high performance computing, green computing, pervasive computing, cloud computing etc. The goal of this journal is to bring together researchers and practitioners from academia and industry to focus on understanding advances in computing and establishing new collaborations in these areas.</p>
 <p style="font:normal 15px Trebuchet MS; line-height:23px;" align="justify">Authors are solicited to contribute to the journal by submitting articles that illustrate research results, projects, surveying works and industrial experiences that describe significant advances in the areas of computing.
@@ -27,7 +27,7 @@ Topics of interest include, but are not limited to, the following :</p>
    <li>Nano Computing</li></ul>
 <h4 style="margin:0 auto; height:25px;"><strong><font color="#FF0000">Important Dates:</font></strong></h4>
 <table align="center" style="margin-top:-90px;font:normal 15px Trebuchet MS; line-height:23px">
-<tr><td>Submission Deadline</td><td>:</td><td>September 27, 2013</td></tr>
-<tr><td>Paper Status Notification</td><td>:</td><td> October 25, 2013</td></tr>
-<tr><td>Final Manuscript Due</td><td>:</td><td>October 27, 2013</td></tr>
+<tr><td>Submission Deadline</td><td>:</td><td>October 15, 2013</td></tr>
+<tr><td>Paper Status Notification</td><td>:</td><td>November 15, 2013</td></tr>
+<tr><td>Final Manuscript Due</td><td>:</td><td>November 18, 2013</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
