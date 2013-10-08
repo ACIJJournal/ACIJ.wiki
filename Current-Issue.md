@@ -33,3 +33,6 @@
     </tr>
   </tbody>
 </table>
+<u>September 2013, Volume 4, Number 5</u></a></h4>
+<table class="show" width="100%" align="center">
+<tbody><tr><td><p><b>Text Classification for Authorship Attribution Analysis</b> [<a href="papers/4513acij01.pdf">Pdf</a> ]<br><span>M. Sudheep Elayidom<sup>1</sup> , Chinchu Jose<sup>2</sup> , Anitta Puthussery<sup>2</sup> , Neenu K Sasi<sup>2</sup>, <sup>1</sup>Cochin University, India and <sup>2</sup>Adi Shankara Institute of Engineering and Technology, India</span>
