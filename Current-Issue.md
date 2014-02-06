@@ -1,6 +1,17 @@
 <table border="1" align="center" cellpadding="0" cellspacing="0">
 <tbody>
 <tr bgcolor="#2877F9">
+<td><strong><a name="january" id="September"><u>January 2014, Volume 5, Number 1</u></a></strong></td></tr>
+<tr><td><p><a href="http://airccse.org/journal/acij/papers/5114acij01.pdf">An Experience-Based Evaluation Process for ERP Bids</a> <br><span>Adnan Al Bar, Victor Basili, Wajdi Al Jedaibi and Abdul Jawad Chaudhry, King Abdulaziz University, Saudi Arabia</span></td></tr>
+<tr><td><p><a href="http://airccse.org/journal/acij/papers/5114acij02.pdf">Satellite Image Compression Technique Based on the Evidence Theory</a> <br><span>Khaled Sahnoun and Noureddine Benabadji, University of Sciences and Technology of Oran, Algeria</span></td></tr>
+<tr><td><p><a href="http://airccse.org/journal/acij/papers/5114acij03.pdf">A Novel Steganographic Scheme Based on Hash Function Coupled With AES Encryption</a> <br><span>Rinu Tresa M J, Athira M Babu and Sobha T, Adi Shankara Institute of Engineering and Technology, Kalady</span></td></tr>
+
+<tr bgcolor="#2877F9">
+<td><strong><a name="january" id="September"><u>January 2014, Volume 5, Number 1</u></a></strong></td></tr>
+<tr><td><p><a href="http://airccse.org/journal/acij/papers/5114acij01.pdf">An Experience-Based Evaluation Process for ERP Bids</a> <br><span>Adnan Al Bar, Victor Basili, Wajdi Al Jedaibi and Abdul Jawad Chaudhry, King Abdulaziz University, Saudi Arabia</span></td></tr>
+<tr><td><p><a href="http://airccse.org/journal/acij/papers/5114acij02.pdf">Satellite Image Compression Technique Based on the Evidence Theory</a> <br><span>Khaled Sahnoun and Noureddine Benabadji, University of Sciences and Technology of Oran, Algeria</span></td></tr>
+
+<tr bgcolor="#2877F9">
       <td><strong><a name="july" id="September"><u>September 2013, Volume 4, Number 5</u></a></strong></td></tr>
 <tr><td><p>Text Classification for Authorship Attribution Analysis [<a href="papers/4513acij01.pdf">Pdf</a> ]<br><span>M. Sudheep Elayidom<sup>1</sup> , Chinchu Jose<sup>2</sup> , Anitta Puthussery<sup>2</sup> , Neenu K Sasi<sup>2</sup>, <sup>1</sup>Cochin University, India and <sup>2</sup>Adi Shankara Institute of Engineering and Technology, India</span></tr>
     <tr bgcolor="#2877F9">
