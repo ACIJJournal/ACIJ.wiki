@@ -27,7 +27,7 @@ Topics of interest include, but are not limited to, the following :</p>
    <li>Nano Computing</li></ul>
 <h4 style="margin:0 auto; height:25px;"><strong><font color="#FF0000">Important Dates:</font></strong></h4>
 <table align="center" style="margin-top:-90px;font:normal 15px Trebuchet MS; line-height:23px">
-<tr><td>Submission Deadline</td><td>:</td><td>  April 26, 2014</td></tr>
-<tr><td>Paper Status Notification</td><td>:</td><td> May 26, 2014</td></tr>
-<tr><td>Final Manuscript Due</td><td>:</td><td> May 30, 2014</td></tr>
+<tr><td>Submission Deadline</td><td>:</td><td>   May 10, 2014</td></tr>
+<tr><td>Paper Status Notification</td><td>:</td><td> June 10, 2014</td></tr>
+<tr><td>Final Manuscript Due</td><td>:</td><td>  June 15, 2014</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
