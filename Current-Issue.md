@@ -1,3 +1,24 @@
+<h4><a name="may"></a><span style="text-decoration: underline; color: #ff0000;">May 2014, Volume 5, Number 2/3</span></h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij01.pdf" target="_blank"><b>Motion Detection in Compressed Video Using Macroblock Classification</b></a>
+M.Usha, M.Kumarasamy College of Engineering, India</td>
+</tr>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij02.pdf" target="_blank"><b>Performance Analysis of Retinal Image Blood Vessel Segmentation</b></a>
+D.Siva Sundhara Raja<sup>1</sup>, S.Vasuki<sup>2</sup> and D.Rajesh Kumar<sup>3</sup>, <sup>1,3</sup>SACS MAVMM Engineering College, India and <sup>2</sup>Velammal College of Engineering &amp; Technology, India</td>
+</tr>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij03.pdf" target="_blank"><b>Downlink Beamforming and Admission Control for Spectrum Sharing Cognitive Radio Mimo System</b></a>
+A. Suban and I. Ramanathan, Velammal College of Engineering &amp; Technology, India</td>
+</tr>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij04.pdf" target="_blank"><b>Face Recognition From a Single Sample Using Rlog Filter and Manifold Analysis</b></a>
+Jaya Susan Edith.S<sup>1</sup> and A.Usha Ruby<sup>2</sup>, <sup>1</sup>CSI College of Engineering, India and <sup>2</sup>Bharath University, India</td>
+</tr>
+</tbody>
+</table>
 <table border="1" align="center" cellpadding="0" cellspacing="0">
 <tbody>
 <tr bgcolor="#2877F9">
