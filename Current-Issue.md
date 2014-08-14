@@ -1,20 +1,38 @@
+<h4><a name="july" id="july"><u>July 2014, Volume 5, Number 4</u></a></h4>
+<table align="center" width="100%">
+  <tbody>
+    <tr>
+      <td><p><a href="http://airccse.org/journal/acij/papers/5414acij01.pdf"><strong>Performance Analysis of Viterbi Decoder for Wireless Applications</strong> </a> <br />
+        G.Sivasankar and L.Thangarani, Mepco Schlenk Engineering College, India</p></td>
+    </tr><br />
+    <tr>
+      <td><p><a href="http://airccse.org/journal/acij/papers/5414acij02.pdf"><strong>All Digital Wide Range Msar Controlled Duty-Cycle Corrector</strong> </a> <br />
+        K.Sindhuja, Theni Kammavar Sangam College of Technology, India</p></td>
+    </tr> <br />
+    <tr>
+      <td><p><a href="http://airccse.org/journal/acij/papers/5414acij03.pdf"><strong>A Decision Tree Based Word Sense Disambiguation System in Manipuri Language</strong></a><br />
+        Richard Laishram Singh<sup>1</sup>, Krishnendu Ghosh<sup>1</sup>, Kishorjit Nongmeikapam<sup>2</sup> and Sivaji Bandyopadhyay<sup>3</sup>, <sup>1</sup>Kalinga Institute of Industrial Technology, India,<sup> 2</sup>Manipur Institute of Technology, India and <sup>3</sup>Jadavpur University, India</p></td>
+    </tr><br />
+  </tbody>
+</table>
+
 <h4><a name="may"></a><span style="text-decoration: underline; color: #ff0000;">May 2014, Volume 5, Number 2/3</span></h4>
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="http://airccse.org/journal/acij/papers/5314acij01.pdf" target="_blank"><b>Motion Detection in Compressed Video Using Macroblock Classification</b></a>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij01.pdf" target="_blank"><b>Motion Detection in Compressed Video Using Macroblock Classification</b></a><br/>
 M.Usha, M.Kumarasamy College of Engineering, India</td>
 </tr>
 <tr>
-<td><a href="http://airccse.org/journal/acij/papers/5314acij02.pdf" target="_blank"><b>Performance Analysis of Retinal Image Blood Vessel Segmentation</b></a>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij02.pdf" target="_blank"><b>Performance Analysis of Retinal Image Blood Vessel Segmentation</b></a><br/>
 D.Siva Sundhara Raja<sup>1</sup>, S.Vasuki<sup>2</sup> and D.Rajesh Kumar<sup>3</sup>, <sup>1,3</sup>SACS MAVMM Engineering College, India and <sup>2</sup>Velammal College of Engineering &amp; Technology, India</td>
 </tr>
 <tr>
-<td><a href="http://airccse.org/journal/acij/papers/5314acij03.pdf" target="_blank"><b>Downlink Beamforming and Admission Control for Spectrum Sharing Cognitive Radio Mimo System</b></a>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij03.pdf" target="_blank"><b>Downlink Beamforming and Admission Control for Spectrum Sharing Cognitive Radio Mimo System</b></a><br/>
 A. Suban and I. Ramanathan, Velammal College of Engineering &amp; Technology, India</td>
 </tr>
 <tr>
-<td><a href="http://airccse.org/journal/acij/papers/5314acij04.pdf" target="_blank"><b>Face Recognition From a Single Sample Using Rlog Filter and Manifold Analysis</b></a>
+<td><a href="http://airccse.org/journal/acij/papers/5314acij04.pdf" target="_blank"><b>Face Recognition From a Single Sample Using Rlog Filter and Manifold Analysis</b></a><br/>
 Jaya Susan Edith.S<sup>1</sup> and A.Usha Ruby<sup>2</sup>, <sup>1</sup>CSI College of Engineering, India and <sup>2</sup>Bharath University, India</td>
 </tr>
 </tbody>
