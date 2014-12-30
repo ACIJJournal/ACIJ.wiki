@@ -7,6 +7,8 @@
 
 
 <h3><a href="http://airccse.org/journal/acij/acij.html"><strong><p align="center"><font color="#FF0000"><font size="+1">  Advanced Computing: An International Journal (ACIJ)
+<h2><p align="center"> ISSN: 2229 -6727 [Online] ; 2229 - 726X [Print]</p></h2>
+<h2><p align="center"><a href="http://airccse.org/journal/acij/acij.html">http://airccse.org/journal/acij/acij.html</a></p></h2>
 
 
 </font></font></strong></h3></a></p>
