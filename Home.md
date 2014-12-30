@@ -7,6 +7,9 @@
 
 
 <h3><a href="http://airccse.org/journal/acij/acij.html"><strong><p align="center"><font color="#FF0000"><font size="+1">  Advanced Computing: An International Journal (ACIJ)
+<strong><p align="center"><font color="blue">ISSN: 2229 -6727 [Online] ; 2229 - 726X [Print]</font></p></strong>
+<p align="center"><a href="http://airccse.org/journal/acij/acij.html"></a></p>
+
 </font></font></strong></h3></a></p>
 <h4><strong><font color="#FF0000">Scope & Topics :</font></strong></h4>
 <p style="font:normal 15px Trebuchet MS; line-height:23px;" align="justify">Advanced Computing: An International Journal (ACIJ) is a bi monthly open access peer-reviewed journal that publishes articles which contribute new results in all areas of the advanced computing. The journal focuses on all technical and practical aspects of high performance computing, green computing, pervasive computing, cloud computing etc. The goal of this journal is to bring together researchers and practitioners from academia and industry to focus on understanding advances in computing and establishing new collaborations in these areas.</p>
