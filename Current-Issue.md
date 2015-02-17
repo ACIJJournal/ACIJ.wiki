@@ -1,3 +1,20 @@
+<h4><a name="jan"></a><span style="text-decoration: underline;">January 2015, Volume 6, Number 1</span></h4>
+<a href="http://airccse.org/journal/acij/papers/6115acij01.pdf"><b>An Approach for Breast Cancer Diagnosis Classification Using Neural Network</b></a>
+Htet Thazin Tike Thein and Khin Mo Mo Tun, University of Computer Studies, Myanmar
+
+<h4><a name="nov"></a><span style="text-decoration: underline;">November 2014, Volume 5, Number 6</span></h4>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5614acij01.pdf"><b>FDTD Computation for Sar Induced in Human Head Due to Exposure to EMF from Mobile Phone</b></a>
+Ashraf A. Aly<sup>1</sup><span class="Apple-converted-space"> </span>and Melinda Piket-May<sup>2</sup>,<span class="Apple-converted-space"> </span><sup>1</sup>Al Khawarizmi College, UAE and<span class="Apple-converted-space"> </span><sup>2</sup>University of Colorado at Boulder, USA</td>
+</tr>
+<tr>
+<td><a href="http://airccse.org/journal/acij/papers/5614acij02.pdf"><b>Generating 3D Model from Video</b></a>
+Svetlana Mijakovska, Igor Nedelkovski and Filip Popovski, St. Kliment Ohridski University - Bitola, Macedonia</td>
+</tr>
+</tbody>
+</table>
 <h4><a name="july" id="july"><u>July 2014, Volume 5, Number 4</u></a></h4>
 <table align="center" width="100%">
   <tbody>
