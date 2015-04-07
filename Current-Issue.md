@@ -1,7 +1,8 @@
+
+<h4><a name="jan"></a><span style="text-decoration: underline;">March 2015, Volume 6, Number 2</span></h4>
 <table>
 <tbody>
 <tr><td>
-<h4><a name="jan"></a><span style="text-decoration: underline;">March 2015, Volume 6, Number 2</span></h4>
 <a href="http://airccse.org/journal/acij/papers/6215acij01.pdf"><b>GPU Application in Cuda Memory</b></a>
 Khoirudin and Jiang Shun-Liang, Nanchang University, China.
 
