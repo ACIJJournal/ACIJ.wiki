@@ -7,10 +7,11 @@
 Khoirudin and Jiang Shun-Liang, Nanchang University, China.
 
 </td></tr></table>
+
+<h4><a name="jan"></a><span style="text-decoration: underline;">January 2015, Volume 6, Number 1</span></h4>
 <table>
 <tbody>
 <tr><td>
-<h4><a name="jan"></a><span style="text-decoration: underline;">January 2015, Volume 6, Number 1</span></h4>
 <a href="http://airccse.org/journal/acij/papers/6115acij01.pdf"><b>An Approach for Breast Cancer Diagnosis Classification Using Neural Network</b></a>
 Htet Thazin Tike Thein and Khin Mo Mo Tun, University of Computer Studies, Myanmar
 </td></tr>
