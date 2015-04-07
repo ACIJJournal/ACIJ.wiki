@@ -4,6 +4,7 @@
 <tbody>
 <tr><td>
 <a href="http://airccse.org/journal/acij/papers/6215acij01.pdf"><b>GPU Application in Cuda Memory</b></a>
+
 Khoirudin and Jiang Shun-Liang, Nanchang University, China.
 
 </td></tr></table>
