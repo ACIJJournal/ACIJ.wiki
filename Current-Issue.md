@@ -1,3 +1,31 @@
+<h4><a name="jan"></a><span style="text-decoration: underline;">May 2016, Volume 7, Number 3</span></h4>
+<table>
+<tbody>
+<tr><td>
+<a href="http://aircconline.com/acij/V7N3/7316acij01.pdf"><b>Security Evaluation of Light-Weight Block Ciphers by GPGPU </b></a><br>
+
+Haruhisa Kosuge and Hidema Tanaka, National Defense Academy of Japan, Yokosuka, Japan
+
+</td></tr>
+
+<tr><td>
+<a href="http://aircconline.com/acij/V7N3/7316acij02.pdf"><b>Colour Image Represention of Multispectral Image Fusion</b></a><br>
+
+Preema Mole and M Mathurakani, Toc H Institute of Science and Technology, India
+
+<tr><td>
+<a href="http://aircconline.com/acij/V7N3/7316acij03.pdf"><b>NEO4J, SQLITE and MYSQL for Hospital Localization </b></a><br>
+Anu Sebastian, Richa Kuriakose, Surekha Mariam Varghese, M.A College of Engineering, India
+</td></tr>
+</table>
+
+</tbody>
+</table>
+
+
+
+
+
 
 <h4><a name="jan"></a><span style="text-decoration: underline;">March 2016, Volume 7, Number 1/2</span></h4>
 <table>
