@@ -47,7 +47,7 @@ Topics of interest include, but are not limited to, the following :</p>
 
 <h4 style="margin:0 auto; height:25px;"><strong><font color="#FF0000">Important Dates:</font></strong></h4>
 <table align="center" style="margin-top:-90px;font:normal 15px Trebuchet MS; line-height:23px">
-<tr><td>Submission Deadline</td><td>:</td><td>     May 21, 2016</td></tr>
-<tr><td>Paper Status Notification</td><td>:</td><td>  June 21, 2016</td></tr>
-<tr><td>Final Manuscript Due</td><td>:</td><td>   June 28, 2016</td></tr>
+<tr><td>Submission Deadline</td><td>:</td><td>     June 25, 2016</td></tr>
+<tr><td>Paper Status Notification</td><td>:</td><td>  July 25, 2016</td></tr>
+<tr><td>Final Manuscript Due</td><td>:</td><td>   July 31, 2016</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
