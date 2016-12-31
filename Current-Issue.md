@@ -2,7 +2,7 @@
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="http://aircconline.com/acij/V7N6/7616acij01.pdf"><b>E-Learning for all with Interface Incorporating Knowledge about User</b></a>
+<td><a href="http://aircconline.com/acij/V7N6/7616acij01.pdf"><b>E-Learning for all with Interface Incorporating Knowledge about User</b></a><br>
 Irene Tiako<sup>1</sup>, Eliane Kouede<sup>1</sup> and Pierre Tiako<sup>2</sup>, <sup>1</sup>University of Yaoundé I, Cameroon and <sup>2</sup>Tiako University, USA</td>
 </tr>
 </tbody>
