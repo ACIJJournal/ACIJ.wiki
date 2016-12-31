@@ -1,3 +1,13 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">November 2016, Volume 7, Number 4/5/6</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V7N6/7616acij01.pdf"><b>E-Learning for all with Interface Incorporating Knowledge about User</b></a>
+Irene Tiako<sup>1</sup>, Eliane Kouede<sup>1</sup> and Pierre Tiako<sup>2</sup>, <sup>1</sup>University of Yaoundé I, Cameroon and <sup>2</sup>Tiako University, USA</td>
+</tr>
+</tbody>
+</table>
+
 <h4><a name="jan"></a><span style="text-decoration: underline;">May 2016, Volume 7, Number 3</span></h4>
 <table>
 <tbody>
