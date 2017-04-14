@@ -1,3 +1,12 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">March 2017, Volume 8, Number 1/2</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V7N6/7616acij01.pdf"><b>Maintaining Data Integrity for Shared Data in Cloud</b></a><br>
+Mrunal M.Ruke, Supriya Gore and Supriya Chavan, Bharati Vidyapeeth College of Engineering, India</td>
+</tr>
+</tbody>
+</table>
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2016, Volume 7, Number 4/5/6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
