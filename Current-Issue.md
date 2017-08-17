@@ -1,3 +1,13 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">July 2017, Volume 8, Number 3/4</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V8N2/8217acij01.pdf"><b>Evaluating the Internal and External Usability Attributes of E-Learning Websites in Saudi Arabia</b></a><br>
+Khalid Al-Omar, King Abdulaziz University, Kingdom of Saudi Arabia</td>
+</tr>
+</tbody>
+</table>
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">March 2017, Volume 8, Number 1/2</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
