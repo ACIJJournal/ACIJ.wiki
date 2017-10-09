@@ -1,3 +1,14 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">September 2017, Volume 8, Number 5</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V8N5/8517acij01.pdf"><b>Maintaining Data Integrity for Shared Data in Cloud</b></a><br>
+Djamal Ziani and Ruba Al-Muwayshir, King Saud University, Saudi Arabia</td>
+</tr>
+</tbody>
+</table>
+
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">July 2017, Volume 8, Number 3/4</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
