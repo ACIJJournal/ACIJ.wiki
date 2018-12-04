@@ -1,3 +1,14 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">November 2018, Volume 9, Number 6</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V9N6/9618acij01.pdf"><b>SECURE OUTSOURCED CALCULATIONS WITH
+HOMOMORPHIC ENCRYPTION</b></a><br>
+Qi Wang, Dehua Zhou and Yanling Li
+Department of Computer Science, Jinan University, China</td>
+</tr>
+</tbody>
+</table>
 <h3><a name="nov"></a><strong><span style="color: #008000;">September 2018, Volume 9, Number 4/5</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
