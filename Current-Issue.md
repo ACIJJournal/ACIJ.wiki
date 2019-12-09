@@ -1,3 +1,11 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">November 2019, Volume 10, Number 6</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V9N6/9618acij01.pdf"><b>Cybersecurity Infrastructure and Security Automation</b></a><br>
+Alex Mathew
+Bethany College, USA</td>
+</tr>
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2018, Volume 9, Number 6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
