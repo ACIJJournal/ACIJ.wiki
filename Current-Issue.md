@@ -6,6 +6,8 @@
 Alex Mathew
 Bethany College, USA</td>
 </tr>
+<table class="show" width="100%" align="center">
+<tbody>
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2018, Volume 9, Number 6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
