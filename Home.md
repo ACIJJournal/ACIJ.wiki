@@ -41,7 +41,7 @@ Topics of interest include, but are not limited to, the following :</p>
 &nbsp;
 
 <strong>Paper Submission:</strong>
-<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail <a href="mailto:acijjournal@yahoo.com">acijjournal@yahoo.com</a> or <a href="mailto:acijjournal@airccse.org">acijjournal@airccse.org</a>.Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. For paper format download the template in this page Manuscript Template</p>
+<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail <a href="mailto:acijjournal@yahoo.com">acijjournal@yahoo.com</a> or <a href="mailto:acijjournal@airccse.org">acijjournal@airccse.org</a>. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. For paper format download the template in this page Manuscript Template</p>
 &nbsp;
 
 
