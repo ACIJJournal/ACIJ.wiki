@@ -41,13 +41,13 @@ Topics of interest include, but are not limited to, the following :</p>
 &nbsp;
 
 <strong>Paper Submission:</strong>
-<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail <a href="mailto:acijjournal@yahoo.com">acijjournal@yahoo.com</a> or <a href="mailto:acijjournal@airccse.org">acijjournal@airccse.org</a>. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. </p>
+<p style="text-align: justify;">Authors are invited to submit papers for this journal through E-mail <a href="mailto:acijjournal@yahoo.com">acijjournal@yahoo.com</a> or <a href="mailto:acij@aircconline.com">acij@aircconline.com</a>. Submissions must be original and should not have been published previously or be under consideration for publication while being evaluated for this Journal. </p>
 &nbsp;
 
 
 <h4 style="margin:0 auto; height:25px;"><strong><font color="#FF0000">Important Dates:</font></strong></h4>
 <table align="center" style="margin-top:-90px;font:normal 15px Trebuchet MS; line-height:23px">
-<tr><td>Submission Deadline</td><td>:</td><td>  July 18, 2020 </td></tr>
-<tr><td>Paper Status Notification</td><td>:</td><td>  August 18, 2020 </td></tr>
-<tr><td>Final Manuscript Due</td><td>:</td><td>August 26, 2020 </td></tr>
+<tr><td>Submission Deadline</td><td>:</td><td>  July 25, 2020 </td></tr>
+<tr><td>Paper Status Notification</td><td>:</td><td>  August 25, 2020 </td></tr>
+<tr><td>Final Manuscript Due</td><td>:</td><td>September 03, 2020 </td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
