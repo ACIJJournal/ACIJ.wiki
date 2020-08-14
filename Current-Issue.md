@@ -1,3 +1,12 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">July 2020, Volume 11, Number 1/2/3/4</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="http://aircconline.com/acij/V11N4/11420acij01.pdf"><b>Exploring the Link Between Leadership and Devops Practice and Principle Adoption</b></a><br>
+Krikor Maroukian<sup>1</sup> and Stephen R. Gulliver<sup>2</sup>, <sup>1</sup>Microsoft, Greece, <sup>2</sup>University of Reading, Henley Business School, UK</td>
+</tr>
+</tbody>
+</table>
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2019, Volume 10, Number 6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
