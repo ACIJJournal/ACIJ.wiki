@@ -1,3 +1,16 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">January 2021, Volume 12, Number 1</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>DETECTION OF FORGERY AND FABRICATION IN PASSPORTS AND VISAS USING CRYPTOGRAPHY AND
+QR CODES</b></a><br>
+Cheman Shaik
+VISH Consulting Services Inc, 6242 N Hoyne Avenue, Chicago IL 60659, USA</tr>
+</tbody>
+</table>
+
+
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">July 2020, Volume 11, Number 1/2/3/4</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
