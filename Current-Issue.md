@@ -4,7 +4,7 @@
 <tr>
 <td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>DETECTION OF FORGERY AND FABRICATION IN PASSPORTS AND VISAS USING CRYPTOGRAPHY AND
 QR CODES</b></a><br>
-Cheman Shaik
+Cheman Shaik,
 VISH Consulting Services Inc, 6242 N Hoyne Avenue, Chicago IL 60659, USA</tr>
 </tbody>
 </table>
