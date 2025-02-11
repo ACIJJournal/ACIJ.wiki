@@ -47,7 +47,7 @@ Topics of interest include, but are not limited to, the following :</p>
 
 <h4 style="margin:0 auto; height:25px;"><strong><font color="#FF0000">Important Dates:</font></strong></h4>
 <table align="center" style="margin-top:-90px;font:normal 15px Trebuchet MS; line-height:23px">
-<tr><td>Submission Deadline</td><td>:</td><td>       December 28, 2024</td></tr>
-<tr><td>Paper Status Notification</td><td>:</td><td>    January 14, 2025</td></tr>
-<tr><td>Final Manuscript Due</td><td>:</td><td> January 21, 2025</td></tr>
+<tr><td>Submission Deadline</td><td>:</td><td>       February 16, 2025</td></tr>
+<tr><td>Paper Status Notification</td><td>:</td><td>    March 15, 2025</td></tr>
+<tr><td>Final Manuscript Due</td><td>:</td><td> March 22, 2025</td></tr>
 <tr><td>Publication Date</td><td>:</td><td>Determined by Editorial Board</td></tr></table>
