@@ -11,7 +11,7 @@ Kuvandikov Yakub and Kabilov Bekzod, Jizzakh Polytechnic Institute, Uzbekistan</
 <table class="show" width="100%" align="center">
 <tbody>
 <tr>
-<td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>Semantically Enhanced Multimodal Neural Architecture for Uzbek Sign Language TranslationFull Text</b></a><br>
+<td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>Semantically Enhanced Multimodal Neural Architecture for Uzbek Sign Language Translation</b></a><br>
 Juraev D.B, Ochilov M.M, Abdullaeva M.I, Tashkent University of Information Technologies named after Muhammad Al-Khwarizmi, Uzbekistan</tr>
 </tbody>
 </table>
