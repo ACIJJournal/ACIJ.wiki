@@ -1,3 +1,25 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">November 2025, Volume 16, Number 6</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>Results of Research on the Dynamics of Wear of the Experimental Copy of the Cultivator's Working Bodies</b></a><br>
+Cheman Shaik,
+Kuvandikov Yakub and Kabilov Bekzod, Jizzakh Polytechnic Institute, Uzbekistan</tr>
+</tbody>
+</table>
+
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V12N1/12121acij01.pdf"><b>Semantically Enhanced Multimodal Neural Architecture for Uzbek Sign Language TranslationFull Text</b></a><br>
+Juraev D.B, Ochilov M.M, Abdullaeva M.I, Tashkent University of Information Technologies named after Muhammad Al-Khwarizmi, Uzbekistan</tr>
+</tbody>
+</table>
+
+
+
+
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">January 2021, Volume 12, Number 1</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
