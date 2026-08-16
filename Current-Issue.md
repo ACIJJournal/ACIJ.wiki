@@ -1,3 +1,13 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">January 2026, Volume 17, Number 1</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N1/17126acij01.pdf"><b>A Two-stage Flow-Based Method for Classifying Encrypted Google Service Traffic</b></a><br>
+Khamdamov Utkir and Tojieva Feruza , Tashkent University of information technologies named after Muhammad
+Al-Khwarizmi, Uzbekistan</tr>
+</tbody>
+</table>
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2025, Volume 16, Number 6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
