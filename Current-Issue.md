@@ -1,3 +1,12 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">July 2026, Volume 17, Number 4</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N4/17426acij01.pdf"><b>A Data-Mining Approach to Library user Segmentation: Clustering Readers by Perceived Marketing Communication</b></a><br>
+Martin V. Grebenyuk, Uzbekistan State Institute of Arts and Culture, Uzbekistan</tr>
+</tbody>
+</table>
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">May 2026, Volume 17, Number 2/3</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
