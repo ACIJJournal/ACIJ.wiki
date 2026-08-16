@@ -1,3 +1,14 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">May 2026, Volume 17, Number 2/3</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N3/17326acij01.pdf"><b>Diagnosis of Crop Diseases Based on the GA-SVM Hybrid Algorithm</b></a><br>
+Mirzaakbar Hudayberdiev 1, Achilov Baxodir 1, Bobomurod Tojibayev 1, Malik Xodjakulov 2, Anvar Ravshanov1
+1 Tashkent university of information technologies named after Muhammad al-Khwarizmi, Uzbekistan
+2 Tashkent State Agrarian University, Uzbekistan</tr>
+</tbody>
+</table>
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">January 2026, Volume 17, Number 1</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
