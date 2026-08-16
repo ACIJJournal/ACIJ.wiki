@@ -8,6 +8,22 @@ Al-Khwarizmi, Uzbekistan</tr>
 </tbody>
 </table>
 
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N1/17126acij02.pdf"><b>Structure of Key Processes in Uzbek Paraphrasing System</b></a><br>
+Akhmedova Khusniya , Tashkent University of Information Technologies, Uzbekistan</tr>
+</tbody>
+</table>
+
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N1/17126acij03.pdf"><b>Decision-Oriented Auditing of Encryption and Key Management Policies Based on Consistency, Stability, and Risk Metrics</b></a><br>
+J. R. Baratov , A. N. Ulashev , T. T. Aynakulov , National University of Uzbekistan , Uzbekistan</tr>
+</tbody>
+</table>
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">November 2025, Volume 16, Number 6</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
