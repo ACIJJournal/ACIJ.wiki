@@ -1,3 +1,40 @@
+<h3><a name="nov"></a><strong><span style="color: #008000;">September 2026, Volume 17, Number 5</span></strong></h3>
+<table class="show" width="100%" align="center">
+<tbody>
+<tr>
+<td><a href="https://aircconline.com/acij/V17N5/17526acij01.pdf"><b>Design and Experimental Evaluation of a Modular Fact-Centered Architecture for Multi-Agent Digital Stream Analysis</b></a><br>
+Dilmurod Khujamberdiyev1,2 and Odil Mamaraufov3, 1Tashkent University of Information Technologies named after
+Muhammad al-Khwarizmi, Uzbekistan, 2Ministry of Digital Technologies of the Republic of Uzbekistan, Uzbekistan
+3Samarkand State University named after Sharof Rashidov, Uzbekistan</tr>
+
+
+<td><a href="https://aircconline.com/acij/V17N5/17526acij02.pdf"><b>Predicting University Student Health KPIs Using Machine Learning: The Impact of Digital Habits and Lifestyle
+on Academic Burnout</b></a><br>
+Tishlikov Sultonjon1, Abdurahmon Kurbanov1, Adilov Abduraim1 and Amirov Javohir2, 1 Gulistan State
+University, Uzbekistan, 2 Gulistan State Pedagogical Institute, Uzbekistan</tr>
+
+
+<td><a href="https://aircconline.com/acij/V17N5/17526acij03.pdf"><b>Machine Learning-Based Multi-Model Time-Series Forecasting of Soil Erosion using GIS: A Case Study of Shahrisabz
+District, Uzbekistan (2023–2030)</b></a><br>
+Mukhammad Bakhriev Bakhriyor o'g'li1, Safarov Fayzali Saminkulovich1 and Ashirov Nazirbek Bayramali o'g'li2
+1Karshi State Technical University, Uzbekistan, 2University of Economics and Pedagogy, Uzbekistan</tr>
+
+
+<td><a href="https://aircconline.com/acij/V17N5/17526acij04.pdf"><b>Forecasting Regional Periodic Tax Revenues using Machine Learning Algorithms</b></a><br>
+Normatova Malika, Gulistan State University, Uzbekistan</tr>
+
+
+<td><a href="https://aircconline.com/acij/V17N5/17526acij05.pdf"><b>Queueing-Based First-Packet Delay Model and Adaptive Resource Management Algorithm for Sdn/Nfv Cloud
+Infrastructure with Clustered Controllers</b></a><br>
+Sokhibjon Botirov, Tashkent University of Information Technologies named after Muhammad al‑Khwarizmi, Uzbekistan</tr>
+
+
+</tbody>
+</table>
+
+
+
+
 <h3><a name="nov"></a><strong><span style="color: #008000;">July 2026, Volume 17, Number 4</span></strong></h3>
 <table class="show" width="100%" align="center">
 <tbody>
